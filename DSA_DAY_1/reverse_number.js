@@ -6,4 +6,4 @@ while(num>0){
     reverse = reverse * 10 + lastdigit;
     num = Math.floor(num/10);
 }
-console.log(reverse)
+console.log(reverse);
